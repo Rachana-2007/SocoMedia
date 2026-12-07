@@ -1,3 +1,5 @@
+
+The deployed project link: https://socomedia.vercel.app
 The prototype working demo, and the hindsight usage: https://drive.google.com/file/d/1nifCNDkfBFJhUUnV95oVbsz3OMEpkJtY/view?usp=sharing
 
 
